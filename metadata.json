@@ -1,0 +1,6 @@
+{
+  "name": "Stickman Cricket Pro League",
+  "description": "3D floodlit stadium stickman cricket with full batting, bowling, directional swipe shots, running between wickets, and career stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
